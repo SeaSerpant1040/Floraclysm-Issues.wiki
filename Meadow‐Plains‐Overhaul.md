@@ -4,11 +4,6 @@ The Plains biome is enhanced into a scenic, peaceful meadowland by integrating n
 
 ---
 
-## 🌸 White Flower Carpets
-*   **Block Base:** Utilizes vanilla `pink_petals` properties under a custom asset rewrite.
-*   **Behavior:** Natively supports multi-stage stacking blocks (1 to 4 flowers deep per tile). 
-*   **Appearance:** Renders as beautiful, sprawling blankets of tiny white daisy heads, completely coating fields in white petal sheets.
-
 ## 🟢 Deep Moss Ground Patches
 *   **Block Base:** Vanilla `moss_block`.
 *   **Behavior:** Driven by a native vegetation patch algorithm. Instead of sitting awkwardly on top of grass like a plant, the features overwrite grass blocks entirely, bedding flush into the grass borders.
