@@ -10,9 +10,7 @@ This wiki contains everything you need to know about the rare flora, natural lan
 
 ### 🌿 1. Flora & Botanicals
 Discover the unique traits, acoustics, and potion brewing properties of our custom flowers:
-*   [Jade Weep](wiki/Jade-Weep) — The rare, resonant flower of the deep Birch Forests.
-*   [Meadow Grace](wiki/Meadow-Grace) — Delicate woodside clusters that bring luck to your journeys.
-*   [Lavender](wiki/Lavender) — Aromatic plains-dwelling stalks that grant powerful health enhancements.
+*   [Flora & Botanicals](wiki/Flora-&-Botanicals) — Everything you need to know about Jade Weep, Meadow Grace, and Lavender.
 
 ### ⛰️ 2. Biome Enhancements & Worldgen
 Explore how the landscape mechanics seamlessly expand your vanilla exploration maps:
@@ -21,8 +19,7 @@ Explore how the landscape mechanics seamlessly expand your vanilla exploration m
 
 ### 🪴 3. Mechanics & Technical Guides
 Understand the underlying vanilla-plus code enhancements built right into the blocks:
-*   [Random Placement Rotations](wiki/Visual-Rotations) — Breaking up uniform grid lines with natural growth.
-*   [Flower Pot Integration](wiki/Flower-Pots) — Bringing the wilderness into your home builds.
+*   [Technical Mechanics & Code Integrations](wiki/Technical-Mechanics) — Random placement rotations and flower pot registry logic.
 
 ---
 
@@ -33,7 +30,4 @@ Floraclysm is co-created and maintained by **SeaSerpant1040** and **Apocalypsing
 *   **License Type:** All Rights Reserved (MANUAL SPECIFICATION)
 *   **Issues Tracker:** [Report Bugs on GitHub](https://github.com/SeaSerpant1040/Floraclysm-Issues/issues)
 
-This mod is protected under strict copyright guidelines. Unauthorized redistributions, reuploads, asset extractions, or derivative decompilations are strictly prohibited under the terms of our license.
-
----
-
+This mod and all associated files, assets, code, textures, models, sounds, and documentation are the exclusive property of the creators. Unauthorized redistributions, reuploads, asset extractions, or derivative decompilations are strictly prohibited under the terms of our license.
