@@ -10,16 +10,16 @@ This wiki contains everything you need to know about the rare flora, natural lan
 
 ### 🌿 1. Flora & Botanicals
 Discover the unique traits, acoustics, and potion brewing properties of our custom flowers:
-*   [Flora & Botanicals](wiki/Flora-&-Botanicals) — Everything you need to know about Jade Weep, Meadow Grace, and Lavender.
+*   [[Flora-&-Botanicals]] — Everything you need to know about Jade Weep, Meadow Grace, and Lavender.
 
 ### ⛰️ 2. Biome Enhancements & Worldgen
 Explore how the landscape mechanics seamlessly expand your vanilla exploration maps:
-*   [The Rejuvenated Birch Forest](wiki/Birch-Forest-Overhaul) — Baby blue skies, moss blankets, and weathered boulders.
-*   [The Serene Meadow Plains](wiki/Meadow-Plains-Overhaul) — White flower carpets, sweet berry patches, and rare birch landmarks.
+*   [[Birch-Forest-Overhaul]] — Baby blue skies, moss blankets, and weathered boulders.
+*   [[Meadow-Plains-Overhaul]] — White flower carpets, sweet berry patches, and rare birch landmarks.
 
 ### 🪴 3. Mechanics & Technical Guides
 Understand the underlying vanilla-plus code enhancements built right into the blocks:
-*   [Technical Mechanics & Code Integrations](wiki/Technical-Mechanics) — Random placement rotations and flower pot registry logic.
+*   [[Technical-Mechanics]] — Random placement rotations and flower pot registry logic.
 
 ---
 
@@ -28,6 +28,6 @@ Understand the underlying vanilla-plus code enhancements built right into the bl
 Floraclysm is co-created and maintained by **SeaSerpant1040** and **Apocalypsing**. 
 
 *   **License Type:** All Rights Reserved (MANUAL SPECIFICATION)
-*   **Issues Tracker:** [Report Bugs on GitHub](https://github.com/SeaSerpant1040/Floraclysm-Issues/issues)
+*   **Issues Tracker:** [Report Bugs on GitHub](https://github.com)
 
 This mod and all associated files, assets, code, textures, models, sounds, and documentation are the exclusive property of the creators. Unauthorized redistributions, reuploads, asset extractions, or derivative decompilations are strictly prohibited under the terms of our license.
